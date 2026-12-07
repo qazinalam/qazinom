@@ -1,0 +1,91 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1828 >>
+stream
+BT
+/F2 15 Tf
+1 0 0 1 48 755 Tm
+(QAZI NOMAN ALAM — RESUME PLACEHOLDER) Tj
+/F2 10.5 Tf
+1 0 0 1 48 737 Tm
+(Data Engineer | Data Platform Engineer | AI & Distributed Systems) Tj
+/F1 9 Tf
+1 0 0 1 48 722 Tm
+(India | qazinalam@gmail.com | github.com/qazinalam | linkedin.com/in/qazinalam) Tj
+/F2 10.5 Tf
+1 0 0 1 48 704 Tm
+(NOTICE: DOCUMENTED PLACEHOLDER PDF) Tj
+/F1 9 Tf
+1 0 0 1 48 691 Tm
+(Replace this file at public/resume/Qazi-Noman-Alam-Data-Engineer.pdf with your) Tj
+/F1 9 Tf
+1 0 0 1 48 679 Tm
+(original exported PDF resume. No component edits are required when replacing.) Tj
+/F2 10.5 Tf
+1 0 0 1 48 661 Tm
+(VERIFIED SUMMARY \(FROM LATEST DATA ENGINEER RESUME\)) Tj
+/F1 9 Tf
+1 0 0 1 48 647 Tm
+(Data Engineer with 2.5+ years of experience designing and building scalable ETL/ELT) Tj
+/F1 9 Tf
+1 0 0 1 48 635 Tm
+(pipelines, batch and real-time ingestion systems, cloud-based data platforms and) Tj
+/F1 9 Tf
+1 0 0 1 48 623 Tm
+(distributed data processing solutions.) Tj
+/F2 10.5 Tf
+1 0 0 1 48 607 Tm
+(VERIFIED EMPLOYMENT HISTORY) Tj
+/F2 9.5 Tf
+1 0 0 1 48 593 Tm
+(1. Cogrion — Data Engineer \(August 2025 - Present | Remote\)) Tj
+/F1 8.8 Tf
+1 0 0 1 48 581 Tm
+(   SQL Server / SSIS / SSAS migration to Azure Databricks, Unity Catalog, Delta Lake, MDX.) Tj
+/F2 9.5 Tf
+1 0 0 1 48 567 Tm
+(2. Okoders — Software Engineer \(Data\) \(June 2024 - August 2025 | Gurugram\)) Tj
+/F1 8.8 Tf
+1 0 0 1 48 555 Tm
+(   15+ production Databricks pipelines, 50GB+ daily data, 99% SLA, Spark, Kafka, Snowflake.) Tj
+/F2 10.5 Tf
+1 0 0 1 48 539 Tm
+(EDUCATION & CERTIFICATIONS) Tj
+/F1 9 Tf
+1 0 0 1 48 525 Tm
+(B.Tech - Electronics & Instrumentation Engineering, M.J.P. Rohilkhand University \(2020-2024\)) Tj
+/F1 8.8 Tf
+1 0 0 1 48 513 Tm
+(Google Data Analytics \(2025\) | Agile Project Management \(2024\) | Python \(2024\) | SQL Advanced \(2024\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002131 00000 n 
+0000002201 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2276
+%%EOF
